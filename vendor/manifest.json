@@ -1,0 +1,20 @@
+{
+  "repository": "https://github.com/freanocank/wechat-decrypt",
+  "commit": "f0b3f9f95dda2d954ee3dbe1d139fb1944a5ecfd",
+  "files": {
+    "LICENSE.wechat-decrypt": {
+      "path": "LICENSE",
+      "sha256": "8ce1f596be018484e59315ae37c8fb397d4fddb05b2f6793af538f54c8e1a6ce"
+    },
+    "wal_snapshot.py": {
+      "path": "scripts/common/wal_snapshot.py",
+      "sha256": "efb021e64e4b561bd6f860faa69fffbd52d4851713389895d854776af342a72d"
+    },
+    "sqlcipher_decrypt.py": {
+      "path": "scripts/common/sqlcipher_decrypt.py",
+      "sha256": "8231428fa401576500e6e755a40a0166bb2b276b86ca7508001dac75a5387604",
+      "upstream_sha256": "1c564e429516132ece02257ca8b496b48005d69bd94da50af6ffd06f43d0b689",
+      "patch": "Use context managers for input file reads; no cryptographic changes."
+    }
+  }
+}

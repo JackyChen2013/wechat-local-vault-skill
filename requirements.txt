@@ -1,0 +1,2 @@
+cryptography==50.0.2
+zstandard==0.25.0; python_version < '3.14'
